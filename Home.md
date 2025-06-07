@@ -1,4 +1,4 @@
-# Welcome to the Mixtape-Engine-Rework wiki!
+# Welcome to the Mixtape Engine wiki!
 
 I will do my best to explain all the new lua/hscript/built-in variables and functions you have access to.
 I will try to keep this updated as best I can, but I don't make any promises.
