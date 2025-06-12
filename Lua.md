@@ -10,19 +10,19 @@ The new LUA things are as follows:
 
 ### Functions
 
-* getCursorMode: Gets the current mode of the cursor as a string
-* setCursorMode: Sets the cursor mode. The modes are as follows:
-Default
-Eraser
-Grabbing
-Hourglass
-Pointer
-Text
-ZoomIn
-ZoomOut
-Crosshair
-Cell
-Scroll
+* `getCursorMode`: Gets the current mode of the cursor as a string
+* `setCursorMode`: Sets the cursor mode. The modes are as follows:
+- Default
+- Eraser
+- Grabbing
+- Hourglass
+- Pointer
+- Text
+- ZoomIn
+- ZoomOut
+- Crosshair
+- Cell
+- Scroll
 
-* setGameOverVideo: When the player dies, instead of the usual game over screen, it plays a video you choose
-* makeVideoSprite: creates a video that acts like a normal sprite
+* `setGameOverVideo`: When the player dies, instead of the usual game over screen, it plays a video you choose
+* `makeVideoSprite`: creates a video that acts like a normal sprite
