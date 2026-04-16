@@ -7,7 +7,13 @@ Now, with that out of the way, lets get started
 
 ***
 # SYSTEM 1: Troll Engine
-This system is the main one the engine uses. 
+This system is the main one the engine uses. While troll engine itself *does* have a wiki page for modcharting, its not fully up-to-date...
+So ill actually do that! Starting with...
+
+## The Modifiers
+The Modifiers this engine has are as follows:
+
+
 
 
 I told you its gonna be alot
