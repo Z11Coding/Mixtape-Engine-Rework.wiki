@@ -7,11 +7,10 @@ Now, with that out of the way, lets get started
 
 ***
 # SYSTEM 1: Troll Engine
-This system is the main one the engine uses. While troll engine itself *does* have a wiki page for modcharting, its not fully up-to-date...
-So ill actually do that! Starting with...
+This system is the main one the engine uses. Now, the [wiki](https://github.com/troll-slaiyers/FNF-Troll-Engine/wiki/Guide-to-Modifiers) troll engine has actually explained how to use it really well, **_BUT_** its got one _tiny_ issue; its all in HScript. Mixtape Engine has modchart support for lua files as well, SO this part of the wiki will basically be explaining that.
+The segments are as follows:
 
-## The Modifiers
-The Modifiers this engine has are as follows:
+
 
 
 
